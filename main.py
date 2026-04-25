@@ -5,7 +5,7 @@ import pandas as pd
 
 pd.options.mode.chained_assignment = None
 
-tifa = telebot.TeleBot('6228719308:AAG-Ebjrd86q0OkqG7uQ-kWu4Q6OntJeOrA')
+tifa = telebot.TeleBot('---^-*-^---')
 
 prs = pd.read_csv('personality.csv')
 
